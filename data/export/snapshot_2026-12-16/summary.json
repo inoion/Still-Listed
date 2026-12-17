@@ -1,0 +1,87 @@
+{
+ "snapshot_date": "2026-12-16",
+ "last_run": {
+  "run_id": 9,
+  "started_at": "2026-12-16T09:56:02+00:00",
+  "ebay_complete": true,
+  "ebay_missing_pages": []
+ },
+ "latest_complete_sweep": {
+  "ebay": 9,
+  "poshmark": 9,
+  "craigslist": 9,
+  "amazon": 9,
+  "walmart": 9
+ },
+ "counts": {
+  "tier_A": 367,
+  "tier_B": 217,
+  "unconfirmed_alias": 30
+ },
+ "total": 614,
+ "seen_in_latest_sweep": {
+  "tier_A": 299,
+  "tier_B": 184,
+  "unconfirmed_alias": 29,
+  "total": 512
+ },
+ "confirmed_live_by_item_page": {
+  "tier_A": 68,
+  "tier_B": 33,
+  "unconfirmed_alias": 1,
+  "total": 102
+ },
+ "headline_listed_on_or_after_2026-12-10": {
+  "tier_A": 19,
+  "tier_B": 14,
+  "unconfirmed_alias": 0,
+  "total": 33
+ },
+ "not_seen_this_time": {
+  "tier_A": 2,
+  "tier_B": 2,
+  "unconfirmed_alias": 0,
+  "total": 4
+ },
+ "gone": {
+  "tier_A": 12,
+  "tier_B": 10,
+  "unconfirmed_alias": 1,
+  "total": 23
+ },
+ "item_page_checks": {
+  "amazon: confirmed live": 1,
+  "ebay: confirmed live": 101,
+  "ebay: not_seen_once (not counted)": 4
+ },
+ "ebay_search": {
+  "2026-12-15": {
+   "nutribullet 600": {
+    "results_shown_by_ebay": 3100,
+    "rows": 3112
+   },
+   "nutribullet 900": {
+    "results_shown_by_ebay": 1900,
+    "rows": 1964
+   },
+   "nutribullet pro 900": {
+    "results_shown_by_ebay": 908,
+    "rows": 908
+   }
+  },
+  "2026-12-16": {
+   "nutribullet 600": {
+    "results_shown_by_ebay": 2600,
+    "rows": 2682
+   },
+   "nutribullet 900": {
+    "results_shown_by_ebay": 1600,
+    "rows": 1602
+   },
+   "nutribullet pro 900": {
+    "results_shown_by_ebay": 798,
+    "rows": 783
+   }
+  }
+ }
+}

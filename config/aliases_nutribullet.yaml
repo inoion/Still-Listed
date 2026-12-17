@@ -1,0 +1,23 @@
+# Observed code aliases. Built by scripts/build_aliases.py from stored listings (no credits).
+# NOT CONFIRMED: none of these codes is on the CPSC/recall-site 184-SKU list.
+# Listings resolved through them are Tier B and marked 'alias (observed, NOT CONFIRMED)'.
+# Rule: >= 8 listings with one wattage cue, >= 80% agreeing.
+observed_aliases:
+- code: NBWL088
+  series: '600'
+  status: NOT CONFIRMED (not on recall site; observed in listings)
+  evidence:
+    listings_with_code: 48
+    with_600W: 26
+    with_900W: 3
+    with_other_wattage: 1
+    agreement: 0.87
+- code: NBBX001
+  series: '600'
+  status: NOT CONFIRMED (not on recall site; observed in listings)
+  evidence:
+    listings_with_code: 12
+    with_600W: 12
+    with_900W: 0
+    with_other_wattage: 0
+    agreement: 1.0

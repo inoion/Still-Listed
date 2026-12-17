@@ -1,0 +1,233 @@
+# StillListed recall config. One file per recall.
+# Claim language: say "still listed". Never say "illegal".
+recall_id: cpsc-27-122-nutribullet
+agency: CPSC
+recall_number: "27-122"
+recall_date: 2026-12-10
+notice_url: https://cpsc.gov/Recalls/2027/Capital-Brands-Recalls-About-31-5-Million-Nutribullet-600-and-900-Series-Blenders-Due-to-Laceration-and-Burn-Hazards
+model_list_url: https://www.600-900w-blenderrecall.expertinquiry.com/fullskulisting  # JS-rendered; read via browser
+importer: Capital Brands Distribution, LLC (Los Angeles, CA)
+brand: Nutribullet
+product: Nutribullet 600 and 900 series personal blenders
+units_us: 31500000
+units_canada: 782914
+hazard: Over-pressurize and forcibly separate when cup rim is damaged; laceration and burn hazards.
+remedy: Free replacement cup for damaged rims (photo + registration); updated warnings package.
+stop_sale_instruction_to_sellers: false   # none in notice text
+sold_from: 2012-03-01
+sold_to: 2026-11-30
+price_usd: {min: 65, max: 120}
+sold_at: [Walmart, The Home Depot, Target, Best Buy, Macy's, QVC, Sam's Club, BJ's Wholesale Club, Amazon.com, Nutribullet.com]
+
+identifiers:
+  front_of_base_text: "Nutribullet"
+  underside_embossed: ["600W", "900W"]
+  series: ["600", "900", "Pro 900"]
+  # CONFIRMED: read 2026-12-14 in Chrome at
+  # https://www.600-900w-blenderrecall.expertinquiry.com/fullskulisting
+  model_numbers_status: CONFIRMED
+  model_numbers:
+    "600W": ["NB-101", "NB101B"]
+    "900W": ["NB-201"]
+  skus_status: CONFIRMED  # spelled exactly as on the page
+  skus:
+    "600W":   # 48 SKUs
+      - "NBR-0501K"
+      - "NBR-0502AK"
+      - "NBR-0502RWM"
+      - "NBR-0601"
+      - "NBR-0601WM"
+      - "NBR-0601WMIN"
+      - "NBR-0601WMTH"
+      - "NBR-0801"
+      - "NBR-0801B"
+      - "NBR-0801IN"
+      - "NBR-0801K"
+      - "NBR-0801R"
+      - "NBR-0801TH"
+      - "NBR-0802"
+      - "NBR-0802K"
+      - "NBR-0802R"
+      - "NBR-0802W"
+      - "NBR-1201"
+      - "NBR-12010"
+      - "NBR-1201B"
+      - "NBR-1201G"
+      - "NBR-1201K"
+      - "NBR-1201P"
+      - "NBR-1201R"
+      - "NBR-1201T"
+      - "NBR-1202B"
+      - "NBR-1202G"
+      - "NBR-1202M"
+      - "NBR-1202P"
+      - "NBR-1202Q"
+      - "NBR-1202R"
+      - "NBR-1401"
+      - "NBR-1401GK"
+      - "NBR-1401GNB"
+      - "NBR-1401GP"
+      - "NBR-1401GPK"
+      - "NBR-1401GR"
+      - "NBR-1401GRAY"
+      - "NBR-1401GRB"
+      - "NBR-1401GSB"
+      - "NBR-1401GT"
+      - "NBR-1401GW"
+      - "NBR-1401GY"
+      - "NBR-1401K"
+      - "NBR-1401P"
+      - "NBR-1401PS-KR"
+      - "NBR-1401R"
+      - "NBR-1402"
+    "900W":   # 136 SKUs
+      - "NB9-01301MAS"
+      - "NB9-0401EUC"
+      - "NB9-0401IND"
+      - "NB9-0401LAV"
+      - "NB9-0401LIN"
+      - "NB9-0601"
+      - "NB9-0601S"
+      - "NB9-0701"
+      - "NB9-0701B"
+      - "NB9-0801AK"
+      - "NB9-0801AW-02"
+      - "NB9-0801AWTH-34"
+      - "NB9-0801K"
+      - "NB9-0801KIN"
+      - "NB9-0801KTH"
+      - "NB9-0801MAJ"
+      - "NB9-0801MAS"
+      - "NB9-0801MP"
+      - "NB9-0801W"
+      - "NB9-0901"
+      - "NB9-0901AK"
+      - "NB9-0901AKIN"
+      - "NB9-0901AKTH"
+      - "NB9-0901AW"
+      - "NB9-0901AWIN"
+      - "NB9-0901AWTH"
+      - "NB9-0901B"
+      - "NB9-0901BKIT"
+      - "NB9-0901C"
+      - "NB9-0901CKIT"
+      - "NB9-0901CN"
+      - "NB9-0901CNKIT"
+      - "NB9-0901COR"
+      - "NB9-0901CORKIT"
+      - "NB9-0901EUC"
+      - "NB9-0901EUCTH"
+      - "NB9-0901FG"
+      - "NB9-0901FGKIT"
+      - "NB9-0901G"
+      - "NB9-0901GM"
+      - "NB9-0901IND"
+      - "NB9-0901INDTH"
+      - "NB9-0901K"
+      - "NB9-0901KIT2"
+      - "NB9-0901L"
+      - "NB9-0901LAV"
+      - "NB9-0901LAVTH"
+      - "NB9-0901LIN"
+      - "NB9-0901LINTH"
+      - "NB9-0901LKIT"
+      - "NB9-0901MAC"
+      - "NB9-0901MAJ"
+      - "NB9-0901MAS"
+      - "NB9-0901MASL"
+      - "NB9-0901MC"
+      - "NB9-0901MCC"
+      - "NB9-0901MG"
+      - "NB9-0901MGKIT"
+      - "NB9-0901MT"
+      - "NB9-0901MTKIT"
+      - "NB9-0901PINK"
+      - "NB9-0901PUR"
+      - "NB9-0901Q"
+      - "NB9-0901R"
+      - "NB9-0901R2"
+      - "NB9-0901R2KIT"
+      - "NB9-0901RG"
+      - "NB9-0901RGKIT"
+      - "NB9-0901S"
+      - "NB9-0901SKIT"
+      - "NB9-0901T"
+      - "NB9-0901TQ"
+      - "NB9-0901TQKIT"
+      - "NB9-0901W"
+      - "NB9-0901WKIT"
+      - "NB9-0902"
+      - "NB9-0902AK"
+      - "NB9-0902AW"
+      - "NB9-0902B"
+      - "NB9-0902G"
+      - "NB9-0902K"
+      - "NB9-0902R"
+      - "NB9-0902RG"
+      - "NB9-0902S"
+      - "NB9-0902W"
+      - "NB9-0999HL"
+      - "NB9-1201BCRF"
+      - "NB9-1301"
+      - "NB9-1301AB"
+      - "NB9-1301ABG"
+      - "NB9-1301AFG"
+      - "NB9-1301AK"
+      - "NB9-1301ALP"
+      - "NB9-1301ALW"
+      - "NB9-1301AM"
+      - "NB9-1301AMG"
+      - "NB9-1301ANB"
+      - "NB9-1301AP"
+      - "NB9-1301ASP"
+      - "NB9-1301AW"
+      - "NB9-1301AW1"
+      - "NB9-1301AY"
+      - "NB9-1301B"
+      - "NB9-1301COR"
+      - "NB9-1301G"
+      - "NB9-1301K"
+      - "NB9-1301MAC"
+      - "NB9-1301MAJ"
+      - "NB9-1301MASL"
+      - "NB9-1301O"
+      - "NB9-1301P"
+      - "NB9-1301PINK"
+      - "NB9-1301PUR"
+      - "NB9-1301R"
+      - "NB9-1301RG"
+      - "NB9-1301S"
+      - "NB9-1301T"
+      - "NB9-1301W"
+      - "NB9-1401"
+      - "NB9-1401ACN"
+      - "NB9-1401AK"
+      - "NB9-1401ANB"
+      - "NB9-1401ASG"
+      - "NB9-1401B"
+      - "NB9-1401K"
+      - "NB9-1401L"
+      - "NB91401PKQ"
+      - "NB9-1401PP"
+      - "NB9-1401R2"
+      - "NB9-1401RG"
+      - "NB9-1401S"
+      - "NB9-1401TQ"
+      - "NB9-1401W"
+      - "NB9-1501(M)"
+      - "NB9-1502(M)"
+      - "NBU-0901"
+
+matching:
+  # Draft rules, not yet tested against real listings.
+  title_must_include_any: ["nutribullet", "nutri bullet"]
+  title_should_include_any: ["600", "900", "600w", "900w", "pro 900", "600 watt", "900 watt"]
+  # Real titles mix "Magic Bullet" with NB-101 (seen on Poshmark), so "magic bullet" is not excluded.
+  title_exclude_any: ["1000w", "1200w", "1700w", "ultra", "turbo", "flex", "rx", "combo"]  # NOT CONFIRMED
+  accessory_words: ["cup", "blade", "gasket", "seal", "lid", "replacement", "extractor", "parts", "bushing"]  # flag, not drop
+  model_regex: '(?i)\bNB-?101B?\b|\bNB-?201\b|\bNBR-?\d{4}|\bNB9-?\d{4}|\bNBU-?0901'  # NOT CONFIRMED against all titles
+
+probe_queries: ["nutribullet 600", "nutribullet 900"]
+claims:
+  allowed: ["still listed"]
+  forbidden: ["illegal"]

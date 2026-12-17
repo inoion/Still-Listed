@@ -1,0 +1,18 @@
+{
+ "checked": 22,
+ "agreement": 0.9545,
+ "agreed": 21,
+ "drawn": 25,
+ "not_settled": [
+  "59"
+ ],
+ "ai_could_not_open": [
+  "54",
+  "74"
+ ],
+ "disagreements": [
+  "36"
+ ],
+ "recorded_on": "2026-12-16",
+ "method": "User opened the pages and pasted their text. Claude read 19 labels from that text and the user confirmed them; the user answered 30, 36 and 43 directly."
+}
