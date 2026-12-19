@@ -39,6 +39,8 @@ Snapshot dated 2026-12-16. Whole recalled 600W/900W blenders only. Counts are **
 
 **Coverage:** one search sweep saw 512 of the 614 listings counted (83%); the other 102 were confirmed by opening their listing pages. The counts are a floor, not an exact total.
 
+![614 still listed by tier: seen in the sweep plus confirmed on the listing page](docs/images/chart-headline.png)
+
 Four more listings could not be confirmed and are shown apart as "not seen this time". 23 tracked listings have ended or sold since tracking began ("gone"). Neither group is in the totals above.
 
 Full numbers, sources and rules: **[METHOD.md](METHOD.md)**.
@@ -55,6 +57,12 @@ Full numbers, sources and rules: **[METHOD.md](METHOD.md)**.
 4. **Tier.** Whole blenders are sorted by the strength of the evidence (see below).
 5. **Seen or not.** Search results vary from one sweep to the next, so a listing missing from a sweep is **not** taken as removed.
 6. **Item-page check.** Each listing the sweep missed gets one request for its own page. If that page shows it is still for sale, it is counted as *confirmed live by item page*. If the page shows it ended, sold or no longer exists, it is marked *gone*. If the page is out of stock or doesn't load, the listing stays *not seen this time*.
+
+Why this step exists: the same three eBay searches reported about 5,900 results on 2026-12-15 and about 5,000 a day later, with repeated rows on some pages. When the 2026-12-16 sweep missed 123 tracked listings, 102 of them were still for sale.
+
+![Same eBay searches, one day apart](docs/images/chart-ebay-results.png)
+
+![What happened to the 123 listings the sweep missed](docs/images/chart-missed-listings.png)
 
 ---
 
